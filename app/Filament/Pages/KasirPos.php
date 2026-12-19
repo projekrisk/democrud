@@ -10,6 +10,7 @@ use App\Support\Rupiah;
 use BackedEnum;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
+use Filament\Support\Enums\Width;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Auth;
@@ -28,6 +29,8 @@ class KasirPos extends Page
     protected static string|UnitEnum|null $navigationGroup = 'Kasir & Transaksi';
 
     protected static ?int $navigationSort = 1;
+
+    protected Width|string|null $maxContentWidth = Width::Full;
 
     protected string $view = 'filament.pages.kasir-pos';
 

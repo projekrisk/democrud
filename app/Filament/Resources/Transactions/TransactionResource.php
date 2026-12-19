@@ -22,9 +22,9 @@ class TransactionResource extends Resource
 
     protected static ?string $modelLabel = 'Transaksi';
 
-    protected static ?string $pluralModelLabel = 'Riwayat Transaksi';
+    protected static ?string $pluralModelLabel = 'Riwayat Transaksi EDIT';
 
-    protected static ?string $navigationLabel = 'Riwayat Transaksi';
+    protected static ?string $navigationLabel = 'Riwayat Transaksi EIDT';
 
     protected static string|UnitEnum|null $navigationGroup = 'Kasir & Transaksi';
 
